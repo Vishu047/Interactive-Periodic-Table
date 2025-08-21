@@ -1,0 +1,199 @@
+/* General Body Styles */
+body {
+font-family: 'Inter', sans-serif;
+background: linear-gradient(to right, #6a11cb, #2575fc);
+color: #333;
+margin: 0;
+padding: 20px;
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+}
+
+/* Main Container */
+.container {
+
+background-color: rgba(255, 255, 255, 0.9);
+padding: 20px;
+border-radius: 15px;
+box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+width: 100%;
+max-width: 1200px;
+}
+
+/* Main Title */
+.main-title {
+font-size: 2.5rem;
+font-weight: 700;
+text-align: center;
+margin-bottom: 20px;
+color: #333;
+text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+/* Element Details Display */
+.element-details-container {
+background-color: #fff;
+padding: 20px;
+border-radius: 10px;
+box-shadow: inset 0 2px 4px rgba(0,0,0,0.06);
+margin-bottom: 20px;
+min-height: 150px;
+
+display: flex;
+align-items: center;
+justify-content: center;
+transition: all 0.3s ease;
+}
+
+.placeholder-text {
+text-align: center;
+color: #888;
+font-size: 1.1rem;
+}
+
+/* Periodic Table Grid */
+.periodic-table-grid {
+display: grid;
+grid-template-columns: repeat(18, minmax(0, 1fr));
+gap: 5px;
+}
+
+/* Element Tile Styles */
+.element {
+padding: 5px;
+border-radius: 8px;
+text-align: center;
+font-size: 0.8rem;
+cursor: pointer;
+
+transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s
+ease;
+border: 1px solid rgba(0,0,0,0.1);
+}
+
+.element:hover {
+transform: scale(1.15) rotate(3deg);
+z-index: 10;
+box-shadow: 0 15px 25px rgba(0, 0, 0, 0.2);
+}
+
+.element.active {
+transform: scale(1.1);
+box-shadow: 0 0 0 4px #4a90e2, 0 5px 15px rgba(0,0,0,0.3);
+z-index: 20;
+}
+
+.element .symbol {
+font-size: 1.5rem;
+font-weight: 600;
+}
+
+.element .name {
+font-size: 0.7rem;
+}
+
+.element .number {
+
+font-size: 0.7rem;
+opacity: 0.7;
+}
+
+/* Element Category Colors */
+.alkali-metal { background-color: #ff6b6b; color: white; }
+.alkaline-earth-metal { background-color: #ff9f43; color: white; }
+.lanthanide { background-color: #f368e0; color: white; }
+.actinide { background-color: #be2edd; color: white; }
+.transition-metal { background-color: #48dbfb; color: white; }
+.post-transition-metal { background-color: #1dd1a1; color: white; }
+.metalloid { background-color: #feca57; color: white; }
+.reactive-nonmetal { background-color: #fffa65; color: #333; }
+.noble-gas { background-color: #5f27cd; color: white; }
+.unknown { background-color: #ced6e0; color: #333; }
+
+/* Legend Styles */
+.legend-container {
+margin-top: 20px;
+padding: 15px;
+background-color: #fff;
+border-radius: 10px;
+box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.legend-title {
+
+font-size: 1.2rem;
+font-weight: 600;
+margin-bottom: 10px;
+text-align: center;
+}
+
+.legend-grid {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 15px;
+}
+
+.legend-item {
+display: flex;
+align-items: center;
+font-size: 0.9rem;
+}
+
+.legend-color {
+width: 20px;
+height: 20px;
+border-radius: 50%;
+margin-right: 8px;
+border: 1px solid rgba(0,0,0,0.1);
+}
+
+/* Details Display Styling */
+.details-content {
+width: 100%;
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 15px;
+}
+
+@media (min-width: 768px) {
+.details-content {
+flex-direction: row;
+justify-content: space-around;
+}
+}
+
+.details-symbol-name {
+text-align: center;
+}
+
+.details-symbol {
+font-size: 4rem;
+font-weight: 700;
+color: #2575fc;
+}
+
+.details-name {
+font-size: 1.5rem;
+font-weight: 600;
+}
+
+.details-info p {
+margin: 5px 0;
+font-size: 1rem;
+}
+
+.details-wiki a {
+color: #6a11cb;
+text-decoration: none;
+font-weight: 500;
+transition: color 0.2s;
+}
+
+.details-wiki a:hover {
+color: #2575fc;
+text-decoration: underline;
+}
